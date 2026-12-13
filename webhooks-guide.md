@@ -43,7 +43,7 @@ Example request (IDs are placeholders):
 POST /api/instances/{id}/webhooks/{webhook_id}/incoming
 Content-Type: application/json
 
-{"phone": "+201234567890", "message": "Your order #1234 is confirmed!", "name": "Ahmed"}
+{"phone": "+201030741766", "message": "Your order #1234 is confirmed!", "name": "Ahmed"}
 ```
 Expected response on success:
 ```json
@@ -59,7 +59,7 @@ Topics: orders/create, orders/updated, orders/paid, customers/create.
 
 Sample payload:
 ```json
-{"id": 820982911946154508, "order_number": 1234, "total_price": "199.00", "customer": {"first_name": "Ahmed", "phone": "+201234567890"}}
+{"id": 820982911946154508, "order_number": 1234, "total_price": "199.00", "customer": {"first_name": "Ahmed", "phone": "+201030741766"}}
 ```
 Shopify sends `X-Shopify-Hmac-SHA256`; add a Secret when creating the webhook for automatic verification. Shopify retries if it gets no 200 within 5 seconds.
 
