@@ -6,6 +6,7 @@ How to get WhatsApp events out of [whats360.live](https://whats360.live) and int
 
 | File | What it covers |
 |---|---|
+| [Dashboard checklist](dashboard-webhook-checklist.md) | Set up outgoing webhooks and per-device HookURL links, and check what the dashboard confirms |
 | [webhooks-guide.md](webhooks-guide.md) | The main guide: outgoing vs incoming webhooks, the four events, outgoing payload fields, Shopify, WooCommerce, n8n, the dashboard templates, testing, and a Node.js receiver |
 | [hookurl.md](hookurl.md) | HookURL: one receive link per device, the optional `X-Hook-Secret` header, and the parts the dashboard does not document |
 | [node-webhook-receiver.js](node-webhook-receiver.js) | Dependency-free Node.js receiver for an outgoing webhook. Run it behind HTTPS and point your webhook URL at it |
